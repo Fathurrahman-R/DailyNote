@@ -1,0 +1,10 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+/* Jangan hapus import bawaan! */
+@import '../../../../public/css/filament/filament/app.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+.fi-sidebar-open{
+    @apply bg-gray-400 dark:bg-gray-900 !important;
+}
